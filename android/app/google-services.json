@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "753180338023",
+    "project_id": "book-tracker-16102025-5cb5c",
+    "storage_bucket": "book-tracker-16102025-5cb5c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:753180338023:android:3948c0278ad01300dcf1c2",
+        "android_client_info": {
+          "package_name": "com.example.book_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeCnA0yUxmHqHcmZYWy5KMIc8xxpI-cUs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
